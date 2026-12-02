@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "431219244050",
+    "project_id": "nexadesk-c374a",
+    "storage_bucket": "nexadesk-c374a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431219244050:android:d00d88bbe41376aea12ccb",
+        "android_client_info": {
+          "package_name": "build.gradle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXUHwepwzzXlEwNkErWIk2SbkZrqsfA2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
